@@ -6,3 +6,4 @@ Welcome to the elasticsearch-winnowing wiki!
 - https://en.wikipedia.org/wiki/Rolling_hash
 - https://github.com/lemire/rollinghashjava
 - https://github.com/suminb/winnowing
+- https://github.com/ankmathur96/Document-Winnowing
